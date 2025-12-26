@@ -78,10 +78,10 @@ export default function VaultDashboard() {
     setCredentials(getCredentials());
   }, []);
 
-  useEffect(() => {
-  const unlocked = localStorage.getItem('vaultUnlocked');
-  if (!unlocked) router.push('/login');
-}, []);
+//   useEffect(() => {
+//   const unlocked = localStorage.getItem('vaultUnlocked');
+//   if (!unlocked) router.push('/login');
+// }, []);
 
 
   const filteredCredentials = credentials.filter(cred =>
