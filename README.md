@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Locksy – Password Vault
 
-## Getting Started
+Locksy is a secure, client-side password manager built with Next.js and React. It allows users to store, manage, and generate strong passwords for websites and applications in a visually appealing, easy-to-use interface. The vault can be locked to protect sensitive data from unauthorized access.
 
-First, run the development server:
+Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Add, Edit, Delete Credentials – Manage website, username, email, password, and notes.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Search – Quickly find passwords by website, username, or email.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Copy to Clipboard – Easily copy username, email, or password.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Password Generator – Generate strong, secure passwords automatically.
 
-## Learn More
+Show/Hide Passwords – Toggle visibility for added security.
 
-To learn more about Next.js, take a look at the following resources:
+Vault Locking – Lock the vault to clear sensitive data and require re-authentication.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Responsive Design – Works seamlessly on desktop and mobile.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Visual Icons – Dynamic icons for common websites for better visual identification.
 
-## Deploy on Vercel
+Demo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+(Optional: Add screenshots or a GIF showcasing the UI, search, and vault lock functionality.)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Technologies
+
+Next.js – Framework for server-rendered React applications.
+
+React – UI library for building interactive components.
+
+TypeScript – Type safety and better developer experience.
+
+Tailwind CSS – Utility-first CSS framework for styling.
+
+Lucide React Icons – Modern icons for UI elements.
+
+SweetAlert2 – Beautiful alerts for adding, editing, and deleting credentials.
+
+Local Storage – Optional persistence for client-side vault storage.
+
+Usage
+
+Add Credential – Click Add Password, fill in website, username, email, password, and optional notes, then save.
+
+Edit Credential – Open a credential, click Edit, modify the fields, and confirm.
+
+Delete Credential – Open a credential, click Delete, and confirm deletion.
+
+Search – Use the search bar to filter credentials by website, username, or email.
+
+Generate Password – Click the key icon when adding a password to generate a secure password automatically.
+
+Lock Vault – Click Lock Vault in the header to clear all credentials from memory and require re-login.
